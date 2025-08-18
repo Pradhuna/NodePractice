@@ -28,3 +28,10 @@ function nameFunction(){
 for(let i=0; i<5; i++){
     nameFunction();
 }
+
+
+const button = document.getElementById("myButton");
+
+button.addEventListener("click", function() {
+    console.log('Button was clicked!');
+});
