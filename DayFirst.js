@@ -10,3 +10,21 @@ const PI = 3.14;
 const r = 5;
 const area = PI * r * r;
 console.log(area);
+
+function myFunction() {
+    console.log('Hello from myFunction!');
+}
+myFunction();
+
+function add(a, b) {
+    return a + b;
+}
+let sum = add(3, 4);
+console.log(sum);
+
+function nameFunction(){
+    console.log('Pradhuna!');
+}
+for(let i=0; i<5; i++){
+    nameFunction();
+}
