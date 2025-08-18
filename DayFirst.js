@@ -35,3 +35,10 @@ const button = document.getElementById("myButton");
 button.addEventListener("click", function() {
     console.log('Button was clicked!');
 });
+
+for(let i=1; i<10; i++){
+    while(i % 2 === 0){
+        console.log(i);
+        i++;
+    }
+}
